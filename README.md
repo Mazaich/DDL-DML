@@ -16,7 +16,7 @@
 2. [Скриншот таблицы в сыормированном тектовом файле](https://github.com/Mazaich/DDL-DML/blob/main/Снимок%20экрана%20от%202025-09-24%2010-25-36.png?raw=true)
 
 
-Список команд (в порядке использования):
+Список команд (в порядке использования):<< 'EOF'
 
 Задание 1:
 sudo apt install mysql-server-8.0 -y
@@ -51,6 +51,6 @@ mysql: SELECT
          TABLE_NAME
        ORDER BY 
          TABLE_NAME;
-
+EOF
 
 
