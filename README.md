@@ -12,11 +12,11 @@
 
 Задание 2
 
-1. [Скриншот таблицы в сыормированном тектовом файле](https://github.com/Mazaich/DDL-DML/blob/main/Снимок%20экрана%20от%202025-09-24%2010-08-43.png?raw=true)
-2. [Скриншот таблицы в сыормированном тектовом файле](https://github.com/Mazaich/DDL-DML/blob/main/Снимок%20экрана%20от%202025-09-24%2010-25-36.png?raw=true)
+1. [Скриншот таблицы в сформированном тектовом файле](https://github.com/Mazaich/DDL-DML/blob/main/Снимок%20экрана%20от%202025-09-24%2010-08-43.png?raw=true)
+2. [Скриншот таблицы в сформированном тектовом файле](https://github.com/Mazaich/DDL-DML/blob/main/Снимок%20экрана%20от%202025-09-24%2010-25-36.png?raw=true)
 
 
-Список команд (в порядке использования):<< 'EOF'
+Список команд (в порядке использования)
 
 Задание 1:
 sudo apt install mysql-server-8.0 -y
@@ -39,7 +39,7 @@ mysql: SHOW TABLES;
 
 Задание 2:
 mysql: USE sakila;
-mysql: SELECT 
+mysql: SELECT
          TABLE_NAME AS 'Table Name',
          GROUP_CONCAT(COLUMN_NAME) AS 'Primary Key'
        FROM 
@@ -51,6 +51,5 @@ mysql: SELECT
          TABLE_NAME
        ORDER BY 
          TABLE_NAME;
-EOF
 
 
